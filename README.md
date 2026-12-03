@@ -34,6 +34,10 @@ flowchart LR
 
 ### 🚀 [Click Here to Launch the Live Interactive 3-Page Dashboard →](https://hellena278.github.io/Warehouse-Executive-Control-Center/)
  
+### 🧪 Prescriptive Replenishment Simulation
+To validate our Reorder Point (`ROP = 3 units`) policy, the Python simulation engine models daily demand depletion and automated PO replenishment triggers across 2016–2018:
+
+![Inventory Trajectory with Reorder Point](sawtooth_trajectory.png)
 
 ## Star Schema Pipeline
 
