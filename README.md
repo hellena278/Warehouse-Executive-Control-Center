@@ -26,7 +26,7 @@ flowchart LR
 | **2. Clean & model** | Raw → staging → star schema (`dim_*`, `fact_*`, `vw_reorder_alerts`) with duplicate/null/negative checks |
 | **3. Report** | Dashboard answers four questions: *Are we healthy? What do I order today? Why do stockouts happen? Is it getting worse?* |
  
-![Star schema pipeline](Star_Schema_Data_Cleaning_Pipeline.jpg)
+![Star schema pipeline](Star_Schema_Data_Cleaning_Pipeline.png)
 
 ### 🔍 Key Findings & Business Recommendations
 
