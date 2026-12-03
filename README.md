@@ -27,8 +27,7 @@ flowchart LR
 | **3. Report** | Dashboard answers four questions: *Are we healthy? What do I order today? Why do stockouts happen? Is it getting worse?* |
 
 
-> **How does a warehouse sit on $260K of stock yet fail to fulfill 6% of customer orders?**  
-> By building an end-to-end Python ETL, MySQL Star Schema, and live telemetry control center, I uncovered **$48.9K trapped in slow-moving Class C bloat** while a single **+8.2-day vendor bottleneck** silently starved top-earning Class A shelves.
+## 3 Pages Dashboard 
 
 [![Live Interactive Dashboard](dashboard_preview.png)](https://hellena278.github.io/Warehouse-Executive-Control-Center/)
 
