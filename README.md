@@ -30,10 +30,13 @@ flowchart LR
 > **How does a warehouse sit on $260K of stock yet fail to fulfill 6% of customer orders?**  
 > By building an end-to-end Python ETL, MySQL Star Schema, and live telemetry control center, I uncovered **$48.9K trapped in slow-moving Class C bloat** while a single **+8.2-day vendor bottleneck** silently starved top-earning Class A shelves.
 
-[![Live Interactive Dashboard](assets/dashboard_preview.png)](https://hellena278.github.io/Warehouse-Executive-Control-Center/)
+[![Live Interactive Dashboard](dashboard_preview.png)](https://hellena278.github.io/Warehouse-Executive-Control-Center/)
 
 ### 🚀 [Click Here to Launch the Live Interactive 3-Page Dashboard →](https://hellena278.github.io/Warehouse-Executive-Control-Center/)
  
+
+## Star Schema Pipeline
+
 ![Star schema pipeline](Star_Schema_Data_Cleaning_Pipeline.png)
 
 ### 🔍 Key Findings & Business Recommendations
