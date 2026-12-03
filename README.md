@@ -16,7 +16,7 @@ flowchart LR
     B --> C[(🗄️ MySQL RAW<br/>7 tables)]
     C --> D[🧹 STAGING<br/>clean types, dates,<br/>fix anomalies]
     D --> E[⭐ ANALYTICS<br/>dim + fact star schema,<br/>ABC, reorder view]
-    E --> F[📊 Power BI<br/>4-page executive dashboard]
+    E --> F[📊 HTML<br/>3-page executive dashboard]
     F --> G[✅ Decisions<br/>what to order today,<br/>which supplier to fix]
 ```
 
@@ -25,6 +25,14 @@ flowchart LR
 | **1. Gather & simulate** | Real Olist orders for the top 200 SKUs; simulated stock movements, reorders, supplier delays and cycle counts |
 | **2. Clean & model** | Raw → staging → star schema (`dim_*`, `fact_*`, `vw_reorder_alerts`) with duplicate/null/negative checks |
 | **3. Report** | Dashboard answers four questions: *Are we healthy? What do I order today? Why do stockouts happen? Is it getting worse?* |
+
+
+> **How does a warehouse sit on $260K of stock yet fail to fulfill 6% of customer orders?**  
+> By building an end-to-end Python ETL, MySQL Star Schema, and live telemetry control center, I uncovered **$48.9K trapped in slow-moving Class C bloat** while a single **+8.2-day vendor bottleneck** silently starved top-earning Class A shelves.
+
+[![Live Interactive Dashboard](assets/dashboard_preview.png)](https://hellena278.github.io/Warehouse-Executive-Control-Center/)
+
+### 🚀 [Click Here to Launch the Live Interactive 3-Page Dashboard →](https://hellena278.github.io/Warehouse-Executive-Control-Center/)
  
 ![Star schema pipeline](Star_Schema_Data_Cleaning_Pipeline.png)
 
